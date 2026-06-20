@@ -1,0 +1,58 @@
+tinydet - licensing
+====================
+
+This repository contains two kinds of material under two licenses.
+
+1. CODE  (the generator, rasterizer, decoder, evaluator, validation and
+   training scripts - everything under guidet/, scripts/, tests/)
+   -> Apache License 2.0  (SPDX: Apache-2.0).
+   Full text: https://www.apache.org/licenses/LICENSE-2.0
+
+2. DATA  (the rendered PNG screenshots and all annotation files - the Zenodo
+   deposit: images/, labels/, gt/) and the TEXT CORPUS (guidet/corpus/*.json)
+   -> Creative Commons Attribution 4.0 International  (SPDX: CC-BY-4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+   All corpus entities are fictional (screened programmatically against common
+   real-name and organisation lists; see the manuscript).
+
+THIRD-PARTY FONTS AND ICONS
+---------------------------
+Font files are NOT redistributed in this repository or in the data deposit.
+The released PNGs are rendered pixels - a derivative of the glyph outlines, not
+copies of the font programs. The copyleft, bundling, renaming and no-sale clauses
+in the licenses below bind the FONT FILES (not redistributed here); none reach the
+rendered output. Every family used to render the deposit permits free
+redistribution of rendered output.
+
+  family / asset                license                              rendered output redistributable
+  ----------------------------  -----------------------------------  --------------------------------
+  Noto Sans (Google)            SIL Open Font License 1.1            yes
+  Noto Sans Mono (Google)       SIL Open Font License 1.1            yes
+  FreeSans (GNU FreeFont)       GPL v3 + font exception              yes
+  Nimbus Sans (URW++)           AGPL v3 + font exception / URW++     yes
+  Nimbus Mono PS (URW++)        AGPL v3 + font exception / URW++     yes
+  Hack (Source Foundry)         Hack Open Font License v2.0 +        yes
+                                Bitstream Vera License (permissive)
+  Font Awesome 7 Free, Solid    Icons CC BY 4.0; Fonts SIL OFL 1.1;  yes (with attribution)
+  (active icon font)            Code MIT
+  Material Icons (Google,       Apache License 2.0                   yes
+  alternate icon font)
+
+CJK / Arabic / Hebrew fonts are NOT installed on the build host and the deposit
+contains no such glyphs; if installed they are Noto Sans CJK/Arabic/Hebrew
+(SIL OFL 1.1 -> rendered output redistributable: yes).
+
+Distributing the images under CC BY 4.0 is consistent with the terms of every
+installed font and icon set above; the only standing obligation is the attribution
+that CC BY 4.0 already requires (which also covers the CC BY 4.0 Font Awesome icon
+glyphs). For any font a future build host adds that cannot be resolved, the
+conservative rule applies definitively: rendered images derived from that family
+are distributed under CC BY 4.0 only insofar as that family's terms permit
+redistribution of rendered output, and reusers needing byte-identical re-rendering
+install that family themselves.
+
+A reuser who wants byte-identical re-rendering installs the same font packages
+(recorded in the reproduction environment); the deposited images are provided so
+that reuse does not require the fonts.
+
+No warranty. The data and code are provided "as is".

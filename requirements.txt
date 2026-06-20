@@ -1,0 +1,6 @@
+numpy>=1.24
+pillow>=10.0
+torch>=2.1
+pytest>=8.0
+# baseline comparison (YOLO26n training/eval)
+ultralytics>=8.4

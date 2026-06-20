@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-gui-detector"
+version = "0.1.0"
+description = "A ~190K-parameter GUI element detector trained purely on synthetic screenshots"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pillow>=10.0", "torch>=2.1"]
+
+[tool.setuptools]
+packages = ["guidet"]
